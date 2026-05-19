@@ -1,6 +1,6 @@
 extends NodeState
 
-@export var player: CharacterBody2D
+@export var player: Player
 @export var animated_sprite_2d: AnimatedSprite2D
 
 var direction: Vector2
@@ -10,7 +10,8 @@ func _on_process(_delta : float) -> void:
 
 
 func _on_physics_process(_delta : float) -> void:
-	direction = GameInputEvents.movement_input()
+	direction = player.player_direction
+	GameInputEvents.movement_input()
 	
 	if direction == Vector2.UP:
 		animated_sprite_2d.play("idle_back")
@@ -22,6 +23,8 @@ func _on_physics_process(_delta : float) -> void:
 		animated_sprite_2d.play("idle_right")
 	else:
 		animated_sprite_2d.play("idle_front")
+	#print("Current direction: ", player.player_direction)
+	#print("Current intput: ", GameInputEvents.movement_input())
 
 
 func _on_next_transitions() -> void:
@@ -36,4 +39,4 @@ func _on_enter() -> void:
 
 
 func _on_exit() -> void:
-	pass
+	animated_sprite_2d.stop()
