@@ -8,7 +8,6 @@ signal transition
 func _on_process(_delta : float) -> void:
 	pass
 
-
 func _on_physics_process(_delta : float) -> void:
 	pass
 
