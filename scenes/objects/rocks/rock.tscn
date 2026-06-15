@@ -25,15 +25,17 @@ radius = 6.0
 [node name="Rock" type="Sprite2D" unique_id=1046508284]
 material = SubResource("ShaderMaterial_8i8v8")
 texture = SubResource("AtlasTexture_ms1l0")
+offset = Vector2(0, -2)
 script = ExtResource("2_bntui")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2146073575]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=465588457]
-position = Vector2(0, 1)
+position = Vector2(0, -1)
 shape = SubResource("CircleShape2D_ab37s")
 
 [node name="HurtComponent" parent="." unique_id=1710725795 instance=ExtResource("3_8i8v8")]
+position = Vector2(0, -2)
 tool = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HurtComponent" unique_id=1603598840]
