@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dbvin55rkpau8" path="res://scenes/houses/small_house.tscn" id="7_ow828"]
 [ext_resource type="PackedScene" uid="uid://df2b0was662vs" path="res://scenes/objects/trees/small_tree.tscn" id="8_4agr7"]
 [ext_resource type="PackedScene" uid="uid://4a5wgg4jitjk" path="res://scenes/objects/trees/big_tree.tscn" id="9_mt8is"]
+[ext_resource type="PackedScene" uid="uid://bwcqdeqg2myun" path="res://scenes/objects/rocks/rock.tscn" id="10_o2x3h"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cbdxd"]
 texture = ExtResource("1_m70i2")
@@ -484,6 +485,7 @@ scenes/2/scene = ExtResource("6_pi5w0")
 scenes/3/scene = ExtResource("7_ow828")
 scenes/4/scene = ExtResource("8_4agr7")
 scenes/5/scene = ExtResource("9_mt8is")
+scenes/6/scene = ExtResource("10_o2x3h")
 
 [resource]
 terrain_set_0/mode = 0
